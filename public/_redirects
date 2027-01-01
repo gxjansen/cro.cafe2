@@ -116,6 +116,17 @@ https://es.cro.cafe/* https://cro.cafe/es/:splat  301!
 /en/podcast  /en/episodes/  301!
 /podcast  /en/episodes/  301!
 
+# Old www.cro.cafe/podcast/<slug> episode URLs, still linked from the
+# episode feed (gui.do/podcasts). They returned 404; send them to the episodes.
+/podcast/educating-your-cro-clients-hiring-for-your-cro-agency           /en/episodes/educating-your-cro-clients-hiring-for-your-cro-agency/  301!
+/podcast/friction-and-momentum-in-brazil-vs-eu-vs-usa                    /en/episodes/friction-and-momentum-in-brazil-vs-eu-vs-usa/  301!
+/podcast/growth-minded-superheroes                                       /en/episodes/growth-minded-superheroes/  301!
+/podcast/how-do-you-maintain-a-no-bs-style                               /en/episodes/how-do-you-maintain-a-no-bs-style/  301!
+/podcast/how-to-craft-copy-on-the-pdp-to-convert-more-first-time-buyers  /en/episodes/how-to-craft-copy-on-the-pdp-to-convert-more-first-time-buyers/  301!
+/podcast/understand-your-products-first-before-optimizing                /en/episodes/understand-your-products-first-before-optimizing/  301!
+/podcast/understanding-the-why                                           /en/episodes/understanding-the-why/  301!
+/podcast/what-separates-the-good-from-the-great                          /en/episodes/what-separates-the-good-from-the-great/  301!
+
 # Individual podcast episodes
 /de/podcast/*  /de/episodes/:splat  301!
 /nl/podcast/*  /nl/episodes/:splat  301!
